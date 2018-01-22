@@ -9,3 +9,4 @@ Controls:
 |=|zoom viewport in|
 |-| zoom viewport out|
 |mouse scroll|adjusts viewport zoom|
+|arrow keys|adjust viewport position (when viewport is not locked)|
