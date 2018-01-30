@@ -11,3 +11,4 @@ Controls:
 |mouse scroll|adjusts viewport zoom|
 |arrow keys|adjust viewport position (when viewport is not locked)|
 |m|Toggle playing music|
+|p|Toggles debug mode|
