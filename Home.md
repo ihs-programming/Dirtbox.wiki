@@ -13,3 +13,13 @@ Controls:
 |m|Toggle playing music|
 |p|Toggles debug mode|
 |Left mouse click|Mine blocks till cursor|
+
+----
+Console Commands:
+
+|Command|Function|
+|--|--|
+|!settime [time]|Changes globaltimer in viewport|
+|!time|Prints current time to console|
+|!characters|Prints number of entities to console|
+|!backgroundsprites|Prints number of background sprites to console|
