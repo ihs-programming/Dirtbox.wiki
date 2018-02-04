@@ -14,6 +14,7 @@ Controls:
 |p|Toggles debug mode|
 |Left mouse click|Mine blocks till cursor|
 |F1|Activate console menu|
+|i|Opens inventory screen|
 
 ----
 Console Commands:
