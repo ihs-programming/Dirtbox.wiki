@@ -25,3 +25,4 @@ Console Commands:
 |!time|Prints current time to console|
 |!characters|Prints number of entities to console|
 |!fly|Makes character 10 times faster|
+|!explode|Destroys all blocks in a large range around the player|
