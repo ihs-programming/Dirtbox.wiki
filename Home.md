@@ -32,3 +32,5 @@ Console Commands:
 |!constatus| View currently connected to server|
 |!send [message]| Sends message to server|
 |!viewmessages| View recieved messages from server|
+|!host| Let other players connect to server|
+|!stophosting| Stops hosting...|
